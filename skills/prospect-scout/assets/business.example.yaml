@@ -1,0 +1,131 @@
+# Perfil del negocio que prospecta. Cópialo como business.yaml y ajústalo.
+# Este ejemplo es un estudio de software ficticio. Cambia nombres, segmentos y textos por los tuyos.
+business:
+  name: "Estudio Ejemplo"
+  tagline: "diseño y desarrollo de software"
+  website: "estudioejemplo.dev"
+  country: "CL"
+  language: "es"
+  report_title: "Prospectos con correo personalizado"
+
+sender:
+  name: "Camila Rojas"
+  signature: |
+    Saludos,
+    Camila Rojas
+    Estudio Ejemplo — diseño y desarrollo de software
+    estudioejemplo.dev
+
+# Variantes de presentación (se elige una por empresa).
+intros:
+  - "Soy Camila Rojas, de Estudio Ejemplo, un estudio de diseño y desarrollo de software."
+  - "Les escribe Camila Rojas, de Estudio Ejemplo. Diseñamos y desarrollamos software a medida."
+  - "Mi nombre es Camila Rojas y dirijo Estudio Ejemplo, un equipo pequeño de diseño y desarrollo de software."
+
+opt_out: "Si no es de su interés, me lo dicen y no vuelvo a escribir."
+
+# Segmentos: la clave es la que usa el campo `segment` de cada prospecto.
+# order define el orden en el reporte. kind: company | startup
+# Para un dev independiente o un estudio pequeño suelen rendir: pymes con web débil,
+# startups sin equipo técnico completo, educación, industria/logística, salud y agencias (white-label).
+segments:
+  smb:
+    label: "Pymes con presencia digital débil"
+    order: 1
+    focus: "su sitio y su atención a clientes"
+    value: "Hacemos sitios y sistemas a medida para pymes, con agenda o cotizador, correo corporativo y mantención mensual a precio pyme."
+    ctas:
+      - "¿Les envío un boceto de cómo podría verse? Sin compromiso."
+      - "Si les sirve, les mando una propuesta corta con precio cerrado."
+  startups:
+    label: "Startups que necesitan capacidad de software"
+    order: 2
+    kind: startup
+    focus: "su producto"
+    value: "Trabajamos como extensión de equipos de producto: diseño UX/UI, frontend y desarrollo, con entregas cortas y comunicación directa."
+    ctas:
+      - "Si tienen backlog que no alcanzan a cubrir, ¿conversamos 20 minutos?"
+      - "Puedo enviarles ejemplos de trabajo y una forma de partir con un sprint de prueba."
+  education:
+    label: "Educación y capacitación"
+    order: 3
+    focus: "la experiencia de sus alumnos"
+    value: "Hacemos plataformas simples de usar a diario, con matrícula, pagos y material en un solo lugar."
+    ctas:
+      - "¿Les muestro en 20 minutos cómo se vería para ustedes?"
+      - "Si les sirve, preparo un boceto con su identidad antes de conversar."
+  industry:
+    label: "Industria, minería y logística"
+    order: 4
+    focus: "su operación y su vitrina comercial"
+    value: "Trabajamos con empresas que operan en terreno, donde importan la trazabilidad, la documentación al día y responder rápido al cliente."
+    ctas:
+      - "¿Tienen 20 minutos para conversar? Si les sirve, primero envío una propuesta corta con alcance y costo."
+      - "Puedo armarles un boceto sin costo para que lo evalúen internamente."
+  health:
+    label: "Clínicas y salud"
+    order: 5
+    focus: "la agenda y la atención de sus pacientes"
+    value: "Hacemos agendas en línea, recordatorios y fichas simples, pensadas para que el equipo administrativo gaste menos tiempo en el teléfono."
+    ctas:
+      - "¿Les muestro en 15 minutos cómo funcionaría con su agenda actual?"
+      - "Si les interesa, les envío una propuesta corta con precio cerrado."
+  agencies:
+    label: "Agencias (alianzas white-label)"
+    order: 6
+    focus: "los proyectos de sus clientes"
+    value: "Podemos ser su equipo de desarrollo cuando un cliente pide algo más que un sitio: sistemas, integraciones o apps, bajo su marca."
+    ctas:
+      - "¿Conversamos 20 minutos para ver si calzamos como aliados?"
+      - "Les puedo enviar casos y una tarifa por proyecto para que la tengan a mano."
+
+# Textos en otros idiomas. compose.py los usa para prospectos de ese idioma
+# (Brasil = pt automáticamente). Lo que no definas aquí se toma de arriba.
+i18n:
+  pt:
+    intros:
+      - "Sou Camila Rojas, da Estudio Ejemplo, um estúdio de design e desenvolvimento de software."
+      - "Quem escreve é Camila Rojas, da Estudio Ejemplo. Projetamos e desenvolvemos software sob medida."
+    opt_out: "Se não for do interesse de vocês, é só me avisar que não escrevo de novo."
+    signature: |
+      Abraços,
+      Camila Rojas
+      Estudio Ejemplo — design e desenvolvimento de software
+      estudioejemplo.dev
+    segments:
+      smb:
+        focus: "o site e o atendimento aos clientes"
+        value: "Fazemos sites e sistemas sob medida, com agenda ou orçamento online, e-mail corporativo e manutenção mensal com preço justo."
+        ctas:
+          - "Posso enviar um esboço de como poderia ficar? Sem compromisso."
+          - "Se ajudar, mando uma proposta curta com preço fechado."
+      startups:
+        focus: "o produto"
+        value: "Trabalhamos como extensão de times de produto: UX/UI, frontend e desenvolvimento, com entregas curtas e comunicação direta."
+        ctas:
+          - "Se há backlog que vocês não conseguem cobrir, conversamos 20 minutos?"
+          - "Posso enviar exemplos de trabalho e uma forma de começar com um sprint de teste."
+      education:
+        focus: "a experiência dos alunos"
+        value: "Fazemos plataformas simples de usar no dia a dia, com matrícula, pagamentos e material num só lugar."
+        ctas:
+          - "Posso mostrar em 20 minutos como ficaria para vocês?"
+          - "Se ajudar, preparo um esboço com a identidade de vocês antes de conversarmos."
+      industry:
+        focus: "a operação e a vitrine comercial"
+        value: "Trabalhamos com empresas que operam em campo, onde rastreabilidade, documentação em dia e resposta rápida ao cliente fazem diferença."
+        ctas:
+          - "Têm 20 minutos para conversar? Se preferirem, envio antes uma proposta curta com escopo e custo."
+          - "Posso montar um esboço sem custo para vocês avaliarem internamente."
+      health:
+        focus: "a agenda e o atendimento dos pacientes"
+        value: "Fazemos agendas online, lembretes e fichas simples, para a equipe administrativa passar menos tempo no telefone."
+        ctas:
+          - "Posso mostrar em 15 minutos como funcionaria com a agenda atual de vocês?"
+          - "Se tiverem interesse, envio uma proposta curta com preço fechado."
+      agencies:
+        focus: "os projetos dos clientes de vocês"
+        value: "Podemos ser o time de desenvolvimento quando um cliente pede mais que um site: sistemas, integrações ou apps, com a marca de vocês."
+        ctas:
+          - "Conversamos 20 minutos para ver se fazemos sentido como parceiros?"
+          - "Posso enviar casos e um valor por projeto para vocês terem à mão."

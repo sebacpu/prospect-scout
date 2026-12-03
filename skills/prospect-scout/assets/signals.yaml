@@ -1,0 +1,79 @@
+# Señal observada (prefijo, minúsculas) -> frase suavizada por idioma.
+# compose.py usa la primera clave que calce con el inicio del campo `signal`.
+# say = español; say_pt = portugués. scan_sites.py escribe señales con estas mismas claves.
+sin https:
+  say: su sitio no tiene HTTPS y los navegadores lo marcan como no seguro
+  offer: rediseño del sitio con certificado y hosting administrado
+  say_pt: o site não tem HTTPS e os navegadores o marcam como não seguro
+usa gmail:
+  say: usan una casilla Gmail como canal oficial
+  offer: correo corporativo con su dominio y una web propia
+  say_pt: vocês usam um Gmail como canal oficial
+usa hotmail:
+  say: usan una casilla Hotmail como canal oficial
+  offer: correo corporativo con su dominio y una web propia
+  say_pt: vocês usam um Hotmail como canal oficial
+plantilla sin completar:
+  say: su web todavía muestra partes de la plantilla sin completar
+  offer: terminar el sitio con su contenido real
+  say_pt: o site ainda mostra partes do template sem preencher
+sitio obsoleto:
+  say: el diseño del sitio ya no refleja el nivel de la empresa
+  offer: rediseño completo
+  say_pt: o design do site já não reflete o nível da empresa
+sitio antiguo:
+  say: el sitio usa un diseño y una tecnología antiguos
+  offer: rediseño completo
+  say_pt: o site usa um design e uma tecnologia antigos
+copyright viejo:
+  say: el sitio parece no actualizarse hace un tiempo
+  offer: renovación del sitio y un plan de mantención
+  say_pt: o site parece não ser atualizado há algum tempo
+error visible:
+  say: hay un error visible en su web
+  offer: corregir la web y dejarla mantenida
+  say_pt: há um erro visível no site
+solo redes:
+  say: su presencia digital está casi solo en redes sociales
+  offer: una web propia que convierta visitas en clientes
+  say_pt: a presença digital está quase só nas redes sociais
+reservas por whatsapp:
+  say: las reservas se coordinan a mano por WhatsApp
+  offer: reservas y pagos en línea
+  say_pt: as reservas são combinadas manualmente pelo WhatsApp
+formulario manual:
+  say: algunos trámites todavía se piden por correo o formulario impreso
+  offer: un flujo 100% en línea
+  say_pt: alguns processos ainda são pedidos por e-mail ou formulário impresso
+sin web:
+  say: no encontré un sitio propio de la empresa
+  offer: un sitio profesional con su dominio
+  say_pt: não encontrei um site próprio da empresa
+ronda reciente:
+  say: acaban de levantar capital
+  offer: capacidad de diseño y desarrollo para ejecutar más rápido
+  say_pt: vocês acabaram de captar investimento
+empresa nueva:
+  say: están partiendo
+  offer: una base digital bien hecha desde el inicio
+  say_pt: vocês estão começando
+premio reciente:
+  say: recibieron un reconocimiento hace poco
+  offer: una vitrina digital a la altura de ese momento
+  say_pt: vocês receberam um reconhecimento recentemente
+cambio de dueños:
+  say: hubo un cambio de administración
+  offer: renovar la presencia digital con la nueva etapa
+  say_pt: houve uma mudança na gestão
+no responsive:
+  say: el sitio no se adapta bien a celulares
+  offer: un sitio responsive pensado para móvil
+  say_pt: o site não se adapta bem ao celular
+constructor gratuito:
+  say: el sitio está en un subdominio de un constructor gratuito
+  offer: dominio propio y un sitio profesional
+  say_pt: o site está num subdomínio de um construtor gratuito
+sitio caído:
+  say: su sitio no estaba cargando cuando lo revisé
+  offer: dejar el sitio estable y monitoreado
+  say_pt: o site não estava carregando quando olhei

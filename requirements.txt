@@ -1,0 +1,4 @@
+reportlab>=4.0
+pyyaml>=6.0
+# opcional: verificación MX en verify_emails.py
+dnspython>=2.4
